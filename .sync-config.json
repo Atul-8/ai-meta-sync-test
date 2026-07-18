@@ -1,0 +1,9 @@
+{
+  "remote": null,
+  "interval": "30m",
+  "strategy": "pull-only",
+  "branches": [
+    "main"
+  ],
+  "auto_rebase": true
+}
